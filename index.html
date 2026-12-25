@@ -215,11 +215,11 @@ const EX=[
  d:'Ellenbogen unter den Schultern, Unterarme parallel. Körper vom Kopf bis zu den Fersen gerade halten und ruhig weiteratmen.',
  tip:'Po nicht nach oben schieben. Wird es zu schwer: Knie ablegen und weiterhalten.',
  A:{t:99,h:0,a1:[0,90],a2:[-3,88],l1:[-81,-81,8],l2:[-82,-82,6]}},
-{id:'band_press',b:1,n:'Schulterdrücken mit Band',type:'r',tgt:10,f:1.1,m:'Schultern · Trizeps',
- d:'Stell dich mittig auf das Band, die Enden auf Schulterhöhe. Arme kontrolliert nach oben strecken und langsam zurück zu den Schultern führen.',
- tip:'Rumpf fest, kein Hohlkreuz – Rippen unten lassen.',
- A:P({a1:[22,168],a2:[18,165],l1:[4,0,90],l2:[-4,-2,90]}),B:P({a1:[176,178],a2:[172,176],l1:[4,0,90],l2:[-4,-2,90]}),anchor:'an1',
- props:[{type:'band',from:{j:'an1',dx:4,dy:4,live:1},to:'ha1'},{type:'band',from:{j:'an2',dx:4,dy:4,live:1},to:'ha2',far:1}]},
+{id:'pike_pushup',b:1,n:'Pike-Liegestütz',type:'r',tgt:6,f:1.5,m:'Schultern · Trizeps · oberer Rücken',mat:1,
+ d:'Hände schulterbreit auf den Boden, Po hoch, sodass dein Körper ein umgedrehtes V bildet. Ellenbogen beugen und den Kopf zwischen den Händen Richtung Boden senken, dann wieder hochdrücken.',
+ tip:'Leichter: Knie leicht beugen oder Füße näher an die Hände. Kopf geht vor die Hände, nicht direkt darunter.',
+ A:{t:48,h:-8,a1:[42,42],a2:[39,39],l1:[-21,-21,68],l2:[-23,-23,66]},
+ B:{t:30,h:-6,a1:[-30,80],a2:[-33,77],l1:[-21,-21,68],l2:[-23,-23,66]},anchor:'to1',fix:['ha1','ha2']},
 {id:'reverse_lunge',b:1,n:'Ausfallschritt rückwärts',type:'r',tgt:8,side:1,f:1.2,m:'Beine · Po · Gleichgewicht',
  d:'Aufrecht stehen, mit einem Bein einen großen Schritt nach hinten machen und beide Knie beugen, bis das hintere Knie knapp über dem Boden ist. Über das vordere Bein zurück in den Stand.',
  tip:'Vorderes Knie bleibt über dem Fuß. Zum Festhalten darfst du eine Stuhllehne nehmen.',
@@ -272,11 +272,11 @@ const EX=[
  B:{t:111,h:0,a1:[0,0],a2:[-2,-2],l1:[-69,-69,10],l2:[60,-75,20]},anchor:'ha1'},
 
 /* ---------------- Block 3 ---------------- */
-{id:'pull_apart',b:3,n:'Band auseinanderziehen',type:'r',tgt:12,f:0.9,m:'Oberer Rücken · hintere Schultern · Haltung',view:'front',
- d:'Band schulterbreit vor der Brust halten, Arme fast gestreckt. Band weit auseinanderziehen, bis es die Brust berührt, und langsam zurückführen.',
- tip:'Schultern tief lassen, Schulterblätter zusammenziehen.',
- A:{t:180,a1:[48,48,.5],l1:[4,2]},B:{t:180,a1:[90,92,1],l1:[4,2]},anchor:{x:'hip',y:'ground'},
- props:[{type:'band',from:'ha1',to:'ha2'}]},
+{id:'band_pullup',b:3,n:'Klimmzüge mit Band-Hilfe',type:'r',tgt:6,f:2.0,m:'Rücken · Bizeps · Griff',view:'front',hang:1,T:[500,1000,500,1300],
+ d:'Widerstandsband mittig über die Stange schlingen und einen Fuß (oder ein Knie) in die Schlaufe stellen. Sauber hochziehen, bis das Kinn über der Stange ist, und kontrolliert ablassen.',
+ tip:'Das Band nimmt dir Gewicht ab – so schaffst du mehr saubere Wiederholungen als ohne. Vorsicht beim Ein- und Aussteigen.',
+ A:{t:180,h:0,a1:[170,172],l1:[4,2]},B:{t:180,h:0,a1:[45,170],l1:[4,2]},anchor:'ha1',
+ props:[{type:'bar',at:{j:'ha1'}},{type:'band',from:{mid:['ha1','ha2'],dx:-3},to:{j:'an1',dx:-3,dy:4,live:1}},{type:'band',from:{mid:['ha1','ha2'],dx:3},to:{j:'an1',dx:3,dy:4,live:1}}]},
 {id:'wall_sit',b:3,n:'Wandsitzen',type:'t',tgt:25,f:1.2,m:'Oberschenkel · Po',
  d:'Rücken an die Wand, Füße etwa einen halben Schritt vor. An der Wand runterrutschen, bis die Knie etwa 90° gebeugt sind, und halten.',
  tip:'Zu schwer? Etwas höher sitzen. Knie bleiben über den Knöcheln.',
@@ -296,11 +296,11 @@ const EX=[
  tip:'Becken bleibt waagerecht. Zu schwer? Zurück zur beidbeinigen Variante.',
  A:{t:-90,h:0,a1:[86,90],a2:[84,88],l1:[125,-20,90],l2:[140,140,230]},
  B:{t:-70,h:-20,a1:[80,90],a2:[78,88],l1:[110,-5,90],l2:[110,110,200]},anchor:'an1'},
-{id:'lateral_raise',b:3,n:'Seitheben mit Band',type:'r',tgt:10,f:1.0,m:'Schultern',view:'front',
- d:'Auf das Band stellen, Arme seitlich am Körper. Arme leicht gebeugt seitlich bis auf Schulterhöhe heben und langsam senken.',
- tip:'Nicht höher als die Schultern, Schultern nicht hochziehen.',
- A:{t:180,a1:[6,4],l1:[4,2]},B:{t:180,a1:[84,92],l1:[4,2]},anchor:{x:'hip',y:'ground'},
- props:[{type:'band',from:{j:'an1',dy:3,live:1},to:'ha1'},{type:'band',from:{j:'an2',dy:3,live:1},to:'ha2'}]},
+{id:'y_raise',b:3,n:'Y-Heben in Bauchlage',type:'r',tgt:10,f:1.0,m:'Schultern · oberer Rücken · Haltung',mat:1,
+ d:'Bauchlage, Arme schräg nach vorn zu einem Y ausgestreckt, Daumen zeigen nach oben. Arme und Brust leicht anheben, 2 Sekunden halten, langsam ablegen.',
+ tip:'Beine bleiben am Boden, Blick zum Boden. Schulterblätter nach hinten-unten ziehen.',
+ A:{t:90,h:0,a1:[93,93],a2:[92,92],l1:[-90,-90,-88],l2:[-90,-90,-88]},
+ B:{t:98,h:2,a1:[112,112],a2:[110,110],l1:[-90,-90,-88],l2:[-90,-90,-88]},anchor:{x:'hip',y:'ground'}},
 {id:'hanging_knee',b:3,n:'Knieheben im Hang',type:'r',tgt:8,f:1.6,m:'Bauch · Griff · Hüftbeuger',hang:1,
  d:'An der Stange hängen, Körper ruhig. Knie kontrolliert Richtung Brust ziehen und langsam wieder senken.',
  tip:'Nicht schwingen. Alternative: im Sitzen auf dem Stuhl die Knie anziehen.',
@@ -323,23 +323,21 @@ const EX=[
  tip:'Leichter: auf den Knien. Langsam und kontrolliert.',
  A:{t:111,h:0,a1:[0,0],a2:[-2,-2],l1:[-69,-69,10],l2:[-71,-71,8]},
  B:{t:111,h:0,a1:[30,-150],a2:[-2,-2],l1:[-69,-69,10],l2:[-71,-71,8]},anchor:'to1'},
-{id:'chest_press',b:4,n:'Brustpresse mit Band',type:'r',tgt:12,f:1.0,m:'Brust · Schultern · Trizeps',
- d:'Band hinter dir auf Brusthöhe befestigen, Schrittstellung. Hände von der Brust nach vorn drücken, bis die Arme gestreckt sind, und langsam zurück.',
- tip:'Ellenbogen leicht unter Schulterhöhe, Rumpf fest.',
- A:{t:178,h:2,a1:[-45,82],a2:[-48,80],l1:[12,-4,90],l2:[-14,-10,90]},
- B:{t:176,h:4,a1:[86,90],a2:[84,88],l1:[12,-4,90],l2:[-14,-10,90]},anchor:'an1',
- props:[{type:'door',at:{j:'sh',dx:-42}},{type:'band',from:{j:'sh',dx:-42,dy:10},to:'ha1'},{type:'band',from:{j:'sh',dx:-42,dy:10},to:'ha2',far:1}]},
+{id:'pushup',b:4,n:'Liegestütz',type:'r',tgt:5,f:1.6,m:'Brust · Schultern · Trizeps · Rumpf',mat:1,
+ d:'Hände etwas breiter als schulterbreit auf den Boden, Körper gerade wie ein Brett. Brust kontrolliert Richtung Boden senken und kraftvoll hochdrücken.',
+ tip:'Wenn die Form nachlässt, auf die Knie wechseln und weitermachen. Ellenbogen schräg nach hinten.',
+ A:{t:111,h:0,a1:[0,0],a2:[-3,-3],l1:[-69,-69,10],l2:[-71,-71,8]},
+ B:{t:101,h:4,a1:[-40,60],a2:[-44,56],l1:[-79,-79,6],l2:[-81,-81,4]},anchor:'to1',fix:['ha1','ha2']},
 {id:'dead_bug',b:4,n:'Dead Bug',type:'r',tgt:8,side:1,f:1.1,m:'Tiefe Bauchmuskulatur',mat:1,
  d:'Rückenlage, Arme zur Decke, Beine im 90°-Winkel angehoben. Einen Arm nach hinten und das gegenüberliegende Bein nach vorn strecken, zurück, Seite wechseln.',
  tip:'Der untere Rücken bleibt am Boden. Beim Strecken langsam ausatmen.',
  A:{t:-90,h:0,a1:[180,180],a2:[178,178],l1:[180,90,180],l2:[178,88,178]},
  B:{t:-90,h:0,a1:[262,262],a2:[178,178],l1:[180,90,180],l2:[96,96,186]},anchor:'hip'},
-{id:'good_morning',b:4,n:'Good Morning mit Band',type:'r',tgt:12,f:1.0,m:'Hintere Oberschenkel · Po · Rücken',
- d:'Auf das Band stellen und es hinter den Nacken auf die Schultern legen. Knie leicht beugen, Hüfte nach hinten schieben und mit geradem Rücken nach vorn neigen, dann aufrichten.',
- tip:'Rücken bleibt gerade, die Bewegung kommt aus der Hüfte.',
- A:P({a1:[25,165],a2:[22,162],l1:[4,0,90],l2:[-4,-2,90]}),
- B:{t:100,h:22,a1:[-55,85],a2:[-58,82],l1:[18,-6,90],l2:[14,-8,90]},anchor:'an1',
- props:[{type:'band',from:{j:'an1',dx:4,dy:4,live:1},to:'ha1'}]},
+{id:'sl_rdl',b:4,n:'Einbeiniges Kreuzheben',type:'r',tgt:8,side:1,f:1.2,m:'Hintere Oberschenkel · Po · Gleichgewicht',
+ d:'Auf einem Bein stehen, Knie leicht gebeugt. Oberkörper mit geradem Rücken nach vorn neigen, während das andere Bein gestreckt nach hinten geht, bis du fast eine Waagerechte bildest. Zurück in den Stand.',
+ tip:'Hüfte bleibt gerade (nicht aufdrehen). Für das Gleichgewicht darfst du eine Stuhllehne leicht berühren.',
+ A:P({a1:[2,2],a2:[-2,-2],l1:[2,0,90],l2:[-6,-6,90]}),
+ B:{t:96,h:4,a1:[0,0],a2:[-3,-3],l1:[10,-6,90],l2:[-88,-88,0]},anchor:'an1'},
 {id:'side_lunge',b:4,n:'Seitlicher Ausfallschritt',type:'r',tgt:6,side:1,f:1.3,m:'Beine · Innenschenkel · Po',view:'front',
  d:'Breiter Stand. Gewicht auf ein Bein verlagern und dieses beugen, das andere Bein bleibt gestreckt. Zurück zur Mitte, dann Seite wechseln.',
  tip:'Fersen bleiben am Boden, Po nach hinten, Brust aufrecht.',
@@ -361,27 +359,23 @@ const EX=[
  tip:'Ideal nach deinen Klimmzügen: Die langsame Abwärtsphase baut genau die Kraft für die 4. und 5. Wiederholung auf.',
  A:{t:180,h:0,a1:[45,170],l1:[4,2]},B:{t:180,h:0,a1:[170,172],l1:[4,2]},
  anchor:'ha1',props:[{type:'bar',at:{j:'ha1'}}]},
-{id:'band_triceps',b:5,n:'Trizepsdrücken mit Band',type:'r',tgt:10,f:1.0,m:'Trizeps',
- d:'Band unter den hinteren Fuß, Enden hinter dem Kopf greifen, Ellenbogen zeigen nach oben. Unterarme nach oben strecken und langsam zurück.',
- tip:'Oberarme bleiben ruhig und nah am Kopf.',
- A:{t:178,h:4,a1:[168,-20],a2:[165,-24],l1:[12,-2,90],l2:[-14,-10,90]},
- B:{t:178,h:2,a1:[172,-185],a2:[170,-187],l1:[12,-2,90],l2:[-14,-10,90]},anchor:'an1',
- props:[{type:'band',from:{j:'an2',dx:4,dy:4,live:1},to:'ha2',far:1}]},
+{id:'calf_raise',b:5,n:'Wadenheben',type:'r',tgt:15,f:0.8,m:'Waden · Sprunggelenke',
+ d:'Aufrecht stehen, eine Hand an der Wand. Fersen langsam so hoch wie möglich heben, kurz halten, wieder absenken.',
+ tip:'Schwerer: auf einer Stufe mit den Fersen über der Kante oder einbeinig.',
+ A:P({l1:[2,0,90],l2:[-2,-1,90]}),B:P({l1:[2,0,40],l2:[-2,-1,40]}),anchor:'to1'},
 {id:'leg_raise',b:5,n:'Beinheben in Rückenlage',type:'r',tgt:8,f:1.3,m:'Unterer Bauch · Hüftbeuger',mat:1,
  d:'Rückenlage, Hände neben dem Po. Gestreckte Beine langsam bis zur Senkrechten heben und kontrolliert wieder absenken, ohne sie abzulegen.',
  tip:'Der untere Rücken bleibt am Boden – sonst die Knie leicht beugen.',
  A:{t:-90,h:0,a1:[90,90],a2:[88,88],l1:[84,84,176],l2:[82,82,174]},B:{t:-90,h:0,a1:[90,90],a2:[88,88],l1:[176,176,262],l2:[174,174,260]},anchor:'hip'},
-{id:'band_row',b:5,n:'Rudern mit Band',type:'r',tgt:12,f:1.0,m:'Rücken · Bizeps · hintere Schulter',
- d:'Band auf Brusthöhe sicher befestigen (Türanker oder Pfosten). Mit gestreckten Armen Spannung aufbauen, dann die Ellenbogen eng am Körper nach hinten ziehen und die Schulterblätter zusammendrücken.',
- tip:'Leichter Ausklang für den Rücken nach der Stangenarbeit. Oberkörper aufrecht, hinten 1 Sekunde halten.',
- A:{t:176,h:4,a1:[86,88],a2:[84,86],l1:[12,-6,90],l2:[-8,-6,90]},
- B:{t:179,h:1,a1:[-40,84],a2:[-44,82],l1:[12,-6,90],l2:[-8,-6,90]},anchor:'an1',
- props:[{type:'door',at:{j:'ha1',dx:48}},{type:'band',from:{j:'ha1',dx:48},to:'ha1'},{type:'band',from:{j:'ha1',dx:48},to:'ha2',far:1}]},
-{id:'band_abduction',b:5,n:'Seitliches Beinheben mit Band',type:'r',tgt:10,side:1,f:1.0,m:'Äußerer Po · Hüfte',view:'front',
- d:'Band als Schlaufe um die Knöchel. Aufrecht stehen und ein Bein gestreckt zur Seite führen, langsam zurück.',
- tip:'Oberkörper nicht zur Seite kippen, Zehen zeigen nach vorn.',
- A:{t:180,a1:[40,-40],l1:[2,2],l2:[2,2]},B:{t:183,a1:[40,-40],l1:[28,28],l2:[-1,-1]},anchor:'an2',
- props:[{type:'band',from:{j:'an1',dy:-3,live:1},to:{j:'an2',dy:-3,live:1}}]},
+{id:'flexed_hang',b:5,n:'Oben halten an der Stange',type:'t',tgt:10,f:2.0,m:'Rücken · Bizeps · Griff',view:'front',hang:1,
+ d:'Mit Hilfe eines Stuhls in die obere Klimmzug-Position gehen: Kinn über der Stange, Ellenbogen gebeugt. So lange wie möglich ruhig halten, dann langsam ablassen.',
+ tip:'Schultern nach unten ziehen, Brust zur Stange. Baut Kraft für den letzten, schwersten Teil des Klimmzugs auf.',
+ A:{t:180,h:0,a1:[45,170],l1:[4,2]},anchor:'ha1',props:[{type:'bar',at:{j:'ha1'}}]},
+{id:'kickback',b:5,n:'Po-Kickback im Vierfüßlerstand',type:'r',tgt:10,side:1,f:1.0,m:'Po · hintere Oberschenkel',mat:1,
+ d:'Vierfüßlerstand. Ein Bein mit 90° gebeugtem Knie nach hinten-oben drücken, bis der Oberschenkel waagerecht ist, kurz halten, zurück. Seite wechseln.',
+ tip:'Rücken bleibt gerade, kein Hohlkreuz. Fußsohle zeigt zur Decke.',
+ A:{t:105,h:0,a1:[0,0],a2:[-2,-2],l1:[0,-90,-90],l2:[-2,-90,-90]},
+ B:{t:105,h:2,a1:[0,0],a2:[-2,-2],l1:[-95,-182,-92],l2:[-2,-90,-90]},anchor:'kn2'},
 {id:'hollow_hold',b:5,n:'Bananenhalte',type:'t',tgt:15,f:1.5,m:'Ganzer Bauch',mat:1,
  d:'Rückenlage, unteren Rücken in den Boden drücken. Schultern, Arme und gestreckte Beine leicht anheben und halten.',
  tip:'Leichter: Knie anwinkeln oder Arme neben den Körper legen.',
@@ -498,6 +492,7 @@ function frame(ex,k){
 }
 function ptSpec(ex,s,J){
   if(typeof s==='string')return J[s];
+  if(s.mid){const S2=s.live?J:ex._A,a=S2[s.mid[0]],b=S2[s.mid[1]];return [(a[0]+b[0])/2+(s.dx||0),(a[1]+b[1])/2+(s.dy||0)];}
   const base=s.live?J[s.j]:ex._A[s.j];return [base[0]+(s.dx||0),base[1]+(s.dy||0)];
 }
 function propBounds(ex,pr){
@@ -665,12 +660,13 @@ const Anim={el:null,i:-1,raf:0,t0:0,
    ===================================================================== */
 const KEY='fit40_v1';
 const DEF={settings:{tr:'mix',anim:true,sound:true,vib:true},
-  profile:{level:'Einsteiger, schafft 3 Klimmzüge',goals:'Kraft & Muskelaufbau, Abnehmen & Ausdauer, allgemein fit bleiben',equip:'Widerstandsband, Klimmzugstange, Stuhl/Bank',limits:'keine',time:'unterschiedlich'},
+  profile:{level:'Einsteiger, schafft 3 Klimmzüge',goals:'Kraft & Muskelaufbau, Abnehmen & Ausdauer, allgemein fit bleiben',equip:'Klimmzugstange, Widerstandsband (nur als Klimmzug-Hilfe), Stuhl/Bank',limits:'keine',time:'unterschiedlich'},
   cur:null,hist:[],bests:{},rec:{pts:0,cnt:0}};
 let S;
 try{S=JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){S=null;}
 if(!S||typeof S!=='object')S=JSON.parse(JSON.stringify(DEF));
 for(const k in DEF){if(S[k]===undefined)S[k]=JSON.parse(JSON.stringify(DEF[k]));}
+if(S.profile&&S.profile.equip==='Widerstandsband, Klimmzugstange, Stuhl/Bank')S.profile.equip=DEF.profile.equip;
 if(S.profile&&S.profile.level==='Einsteiger')S.profile.level='Einsteiger, schafft 3 Klimmzüge';
 for(const k in DEF.settings){if(S.settings[k]===undefined)S.settings[k]=DEF.settings[k];}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){toast('Speichern nicht möglich (privater Modus?)');}}
@@ -790,7 +786,7 @@ function renderHome(){
    <button class="btn ghost" data-a="score">So zählen die Punkte</button>
    <button class="btn ghost" data-a="settings">Einstellungen &amp; Profil</button>
   </div>
-  <p class="muted small" style="text-align:center;margin-top:22px">Alle Daten bleiben nur auf diesem Gerät gespeichert. · Version 1.3</p>
+  <p class="muted small" style="text-align:center;margin-top:22px">Alle Daten bleiben nur auf diesem Gerät gespeichert. · Version 1.4</p>
   </div>`;
 }
 
