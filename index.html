@@ -170,16 +170,16 @@ const BLOCKS=[
 ];
 
 const TRAINERS=[
-  {n:'Jonas', f:0,skin:'#eec19c',hair:'#4a2f1b',hs:'short',top:'#4f7cff',sl:'tee', bot:'#2a2a30',bs:'shorts',shoe:'#e8ecef'},
-  {n:'Malik', f:0,skin:'#6b4029',hair:'#17100b',hs:'buzz', top:'#ff5d8f',sl:'tank',bot:'#23252b',bs:'leg',   shoe:'#f0f0f0',beard:1},
-  {n:'Lukas', f:0,skin:'#f3cdaf',hair:'#d4ad55',hs:'short',top:'#ffd166',sl:'tee', bot:'#33415c',bs:'shorts',shoe:'#e9ecef'},
-  {n:'Diego', f:0,skin:'#c48a5e',hair:'#2a1a0f',hs:'curly',top:'#06d6a0',sl:'tee', bot:'#2c2c3a',bs:'shorts',shoe:'#eaeaea',beard:1},
-  {n:'Kenji', f:0,skin:'#e8c29b',hair:'#101010',hs:'short',top:'#ef476f',sl:'tee', bot:'#26262e',bs:'leg',   shoe:'#f2f2f2'},
-  {n:'Ben',   f:0,skin:'#e2b38f',hair:'#3a291c',hs:'bun',  top:'#9aa6b2',sl:'tank',bot:'#1f3a4d',bs:'shorts',shoe:'#eeeeee',beard:1},
-  {n:'Samir', f:0,skin:'#c99a72',hair:'#1a1310',hs:'curly',top:'#ff9f1c',sl:'tee', bot:'#2b2d3a',bs:'leg',   shoe:'#f4f4f4'},
-  {n:'Tobias',f:0,skin:'#f2c4a4',hair:'#b5562a',hs:'short',top:'#3ddad7',sl:'tank',bot:'#24303a',bs:'shorts',shoe:'#f0f0f0',beard:1},
-  {n:'Kwame', f:0,skin:'#5a3522',hair:'#120c08',hs:'buzz', top:'#f15bb5',sl:'tee', bot:'#2a2a33',bs:'shorts',shoe:'#f2f2f2'},
-  {n:'Emil',  f:0,skin:'#efc8a8',hair:'#6b4a2e',hs:'long', top:'#7b9cff',sl:'tank',bot:'#262a30',bs:'leg',   shoe:'#ededed'}
+  {n:'Jonas', skin:'#eec19c',hair:'#4a2f1b',hs:'short',top:'#2f6fd6',sl:'tee', bot:'#22252c',bs:'shorts',shoe:'#e8ecef'},
+  {n:'Malik', skin:'#6b4029',hair:'#17100b',hs:'buzz', top:'#c8372d',sl:'tank',bot:'#1e2026',bs:'leg',   shoe:'#f0f0f0',beard:1},
+  {n:'Lukas', skin:'#f3cdaf',hair:'#c9a24e',hs:'quiff',top:'#3a8a4a',sl:'tee', bot:'#2c3442',bs:'shorts',shoe:'#e9ecef'},
+  {n:'Diego', skin:'#c48a5e',hair:'#2a1a0f',hs:'curly',top:'#0f9b8e',sl:'tee', bot:'#2a2a33',bs:'shorts',shoe:'#eaeaea',beard:1},
+  {n:'Kenji', skin:'#e8c29b',hair:'#101010',hs:'short',top:'#d9822b',sl:'tee', bot:'#22252c',bs:'leg',   shoe:'#f2f2f2'},
+  {n:'Ben',   skin:'#e2b38f',hair:'#3a291c',hs:'short',top:'#8a96a3',sl:'tank',bot:'#1f3a4d',bs:'shorts',shoe:'#eeeeee',beard:1},
+  {n:'Samir', skin:'#c99a72',hair:'#1a1310',hs:'curly',top:'#d9a62b',sl:'tee', bot:'#2b2d3a',bs:'leg',   shoe:'#f4f4f4',beard:'s'},
+  {n:'Tobias',skin:'#f2c4a4',hair:'#b5562a',hs:'short',top:'#2bb3b1',sl:'tank',bot:'#24303a',bs:'shorts',shoe:'#f0f0f0',beard:1},
+  {n:'Kwame', skin:'#5a3522',hair:'#120c08',hs:'buzz', top:'#4567c8',sl:'tee', bot:'#2a2a33',bs:'shorts',shoe:'#f2f2f2',beard:'s'},
+  {n:'Emil',  skin:'#efc8a8',hair:'#6b4a2e',hs:'quiff',top:'#b0413e',sl:'tee', bot:'#262a30',bs:'leg',   shoe:'#ededed',beard:'s'}
 ];
 
 /* Pose-Notation (Seitenansicht, Blick nach rechts):
@@ -195,18 +195,18 @@ const EX=[
 {id:'squat',b:1,n:'Kniebeuge',type:'r',tgt:12,f:1.0,m:'Beine · Po · Rumpf',
  d:'Füße etwa schulterbreit, Zehen leicht nach außen. Hüfte nach hinten-unten setzen, als würdest du dich auf einen Stuhl setzen, bis die Oberschenkel etwa waagerecht sind. Dann kraftvoll hochdrücken.',
  tip:'Fersen bleiben am Boden, Knie zeigen in Richtung Zehen, Rücken bleibt gerade.',
- A:P({a1:[8,12],a2:[-4,0]}),B:{t:140,h:30,a1:[92,94],a2:[88,90],l1:[80,-22,90],l2:[77,-24,90]},anchor:'an1'},
+ A:P({a1:[8,12],a2:[-4,0]}),B:{t:140,h:30,a1:[92,94],a2:[88,90],l1:[80,-22,90],l2:[77,-24,90]},anchor:'an1',fix:['an2']},
 {id:'incline_pushup',b:1,n:'Liegestütz erhöht',type:'r',tgt:8,f:1.2,m:'Brust · Schultern · Trizeps',
  d:'Hände schulterbreit auf die Kante einer stabilen Bank oder eines Stuhls (an die Wand stellen!). Körper bildet eine gerade Linie. Brust kontrolliert zur Kante senken und wieder wegdrücken.',
  tip:'Ellenbogen zeigen schräg nach hinten (ca. 45°). Bauch und Po bleiben fest.',
  A:{t:130,h:0,a1:[30,30],a2:[26,26],l1:[-50,-50,40],l2:[-52,-52,38]},
  B:{t:117,h:4,a1:[-25,75],a2:[-28,72],l1:[-63,-63,27],l2:[-65,-65,25]},
  anchor:'to1',fix:['ha1','ha2'],props:[{type:'chair',at:{j:'ha1',dx:8,dy:4},w:40,back:'right'}]},
-{id:'pull_up',b:1,n:'Klimmzüge',type:'r',tgt:3,f:3.0,m:'Rücken · Bizeps · Griff · Rumpf',view:'front',hang:1,T:[500,1000,500,1300],
+{id:'pull_up',conc:1,b:1,n:'Klimmzüge',type:'r',tgt:3,f:3.0,m:'Rücken · Bizeps · Griff · Rumpf',view:'front',hang:1,
  d:'Stange etwas breiter als schulterbreit im Obergriff fassen. Aus dem gestreckten Hang die Schulterblätter nach unten ziehen und dich hochziehen, bis das Kinn über der Stange ist. Kontrolliert ablassen, bis die Arme wieder gestreckt sind.',
  tip:'Nicht schwingen, Beine ruhig. Jede saubere Wiederholung zählt – auch wenn es nur 2 sind.',
  A:{t:180,h:0,a1:[170,172],l1:[4,2]},B:{t:180,h:0,a1:[45,170],l1:[4,2]},anchor:'ha1',props:[{type:'bar',at:{j:'ha1'}}]},
-{id:'glute_bridge',b:1,n:'Hüftheben',type:'r',tgt:12,f:1.0,m:'Po · hintere Oberschenkel · unterer Rücken',mat:1,
+{id:'glute_bridge',conc:1,b:1,n:'Hüftheben',type:'r',tgt:12,f:1.0,m:'Po · hintere Oberschenkel · unterer Rücken',mat:1,
  d:'Rückenlage, Füße hüftbreit aufgestellt. Po anspannen und die Hüfte anheben, bis Schultern, Hüfte und Knie eine Linie bilden. Langsam wieder absenken.',
  tip:'Drück dich über die Fersen hoch – oben kein Hohlkreuz.',
  A:{t:-90,h:0,a1:[86,90],a2:[84,88],l1:[125,-20,90],l2:[122,-22,90]},
@@ -239,15 +239,15 @@ const EX=[
  tip:'Ein Polster unter die Knie legen. Kopf in Verlängerung der Wirbelsäule.',
  A:{t:125,h:0,a1:[0,0],a2:[-3,-3],l1:[-55,-95,-125],l2:[-57,-93,-120]},
  B:{t:106,h:6,a1:[-40,50],a2:[-44,46],l1:[-74,-100,-130],l2:[-76,-98,-126]},anchor:'kn1',fix:['ha1','ha2']},
-{id:'chin_up',b:2,n:'Klimmzüge im Untergriff',type:'r',tgt:3,f:2.8,m:'Rücken · Bizeps · Griff',view:'front',hang:1,T:[500,1000,500,1300],
+{id:'chin_up',conc:1,b:2,n:'Klimmzüge im Untergriff',type:'r',tgt:3,f:2.8,m:'Rücken · Bizeps · Griff',view:'front',hang:1,
  d:'Stange schulterbreit im Untergriff fassen (Handflächen zeigen zu dir). Hochziehen, bis das Kinn über der Stange ist, und langsam wieder ablassen.',
  tip:'Im Untergriff helfen die Bizepse mehr mit – meist geht hier eine Wiederholung mehr. Ellenbogen nach unten führen.',
  A:{t:180,h:0,a1:[176,178],l1:[4,2]},B:{t:180,h:0,a1:[25,172],l1:[4,2]},anchor:'ha1',props:[{type:'bar',at:{j:'ha1'}}]},
-{id:'superman',b:2,n:'Superman',type:'r',tgt:10,f:1.0,m:'Unterer Rücken · Po · Schultern',mat:1,
+{id:'superman',conc:1,b:2,n:'Superman',type:'r',tgt:10,f:1.0,m:'Unterer Rücken · Po · Schultern',mat:1,
  d:'Bauchlage, Arme nach vorn gestreckt. Arme, Brust und Beine gleichzeitig leicht anheben, 2 Sekunden halten, wieder ablegen.',
  tip:'Blick bleibt zum Boden. Nur so hoch, wie es angenehm ist.',
  A:{t:90,h:0,a1:[92,92],a2:[91,91],l1:[-90,-90,-88],l2:[-90,-90,-88]},
- B:{t:103,h:2,a1:[110,112],a2:[108,110],l1:[-103,-103,-100],l2:[-101,-101,-98]},anchor:{x:'hip',y:'ground'}},
+ B:{t:96,sp:10,h:2,a1:[112,114],a2:[110,112],l1:[-102,-102,-99],l2:[-100,-100,-97]},anchor:{x:'hip',y:'ground'}},
 {id:'side_plank',b:2,n:'Seitstütz',type:'t',tgt:15,side:1,f:1.2,m:'Seitliche Bauchmuskeln · Schultern',view:'front',mat:1,
  d:'Seitlage, Ellenbogen genau unter der Schulter. Hüfte anheben, bis der Körper eine gerade Linie bildet, und halten. Danach die Seite wechseln.',
  tip:'Einsteiger-Variante: das untere Knie ablegen. Hüfte nicht absinken lassen.',
@@ -272,7 +272,7 @@ const EX=[
  B:{t:111,h:0,a1:[0,0],a2:[-2,-2],l1:[-69,-69,10],l2:[60,-75,20]},anchor:'ha1'},
 
 /* ---------------- Block 3 ---------------- */
-{id:'band_pullup',b:3,n:'Klimmzüge mit Band-Hilfe',type:'r',tgt:6,f:2.0,m:'Rücken · Bizeps · Griff',view:'front',hang:1,T:[500,1000,500,1300],
+{id:'band_pullup',conc:1,b:3,n:'Klimmzüge mit Band-Hilfe',type:'r',tgt:6,f:2.0,m:'Rücken · Bizeps · Griff',view:'front',hang:1,
  d:'Widerstandsband mittig über die Stange schlingen und einen Fuß (oder ein Knie) in die Schlaufe stellen. Sauber hochziehen, bis das Kinn über der Stange ist, und kontrolliert ablassen.',
  tip:'Das Band nimmt dir Gewicht ab – so schaffst du mehr saubere Wiederholungen als ohne. Vorsicht beim Ein- und Aussteigen.',
  A:{t:180,h:0,a1:[170,172],l1:[4,2]},B:{t:180,h:0,a1:[45,170],l1:[4,2]},anchor:'ha1',
@@ -282,7 +282,7 @@ const EX=[
  tip:'Zu schwer? Etwas höher sitzen. Knie bleiben über den Knöcheln.',
  A:{t:180,h:0,a1:[20,60],a2:[16,56],l1:[90,0,90],l2:[88,-2,90]},anchor:{x:'hip',y:'ground'},
  props:[{type:'wall',at:{j:'hip',dx:-12}}]},
-{id:'bird_dog',b:3,n:'Bird-Dog',type:'r',tgt:8,side:1,f:1.0,m:'Rumpf · Rücken · Gleichgewicht',mat:1,
+{id:'bird_dog',conc:1,b:3,n:'Bird-Dog',type:'r',tgt:8,side:1,f:1.0,m:'Rumpf · Rücken · Gleichgewicht',mat:1,
  d:'Vierfüßlerstand. Einen Arm nach vorn und das gegenüberliegende Bein nach hinten strecken, 2 Sekunden halten, zurück. Seite wechseln.',
  tip:'Rücken bleibt flach wie ein Tisch, das Becken kippt nicht.',
  A:{t:105,h:0,a1:[0,0],a2:[-2,-2],l1:[0,-90,-90],l2:[-2,-90,-90]},
@@ -291,17 +291,17 @@ const EX=[
  d:'Stange schulterbreit im Obergriff fassen und mit gestreckten Armen ruhig hängen. Schultern leicht aktiv nach unten ziehen.',
  tip:'Trainiert die Griffkraft für mehr Klimmzüge. Schultern aktiv halten, nicht „durchhängen“.',
  A:{t:180,h:0,a1:[170,172],l1:[3,2]},props:[{type:'bar',at:{j:'ha1'}}]},
-{id:'single_bridge',b:3,n:'Hüftheben einbeinig',type:'r',tgt:8,side:1,f:1.3,m:'Po · hintere Oberschenkel',mat:1,
+{id:'single_bridge',conc:1,b:3,n:'Hüftheben einbeinig',type:'r',tgt:8,side:1,f:1.3,m:'Po · hintere Oberschenkel',mat:1,
  d:'Wie das Hüftheben, aber ein Bein gestreckt in der Luft. Über die Ferse des Standbeins die Hüfte anheben und wieder senken.',
  tip:'Becken bleibt waagerecht. Zu schwer? Zurück zur beidbeinigen Variante.',
  A:{t:-90,h:0,a1:[86,90],a2:[84,88],l1:[125,-20,90],l2:[140,140,230]},
  B:{t:-70,h:-20,a1:[80,90],a2:[78,88],l1:[110,-5,90],l2:[110,110,200]},anchor:'an1'},
-{id:'y_raise',b:3,n:'Y-Heben in Bauchlage',type:'r',tgt:10,f:1.0,m:'Schultern · oberer Rücken · Haltung',mat:1,
+{id:'y_raise',conc:1,b:3,n:'Y-Heben in Bauchlage',type:'r',tgt:10,f:1.0,m:'Schultern · oberer Rücken · Haltung',mat:1,
  d:'Bauchlage, Arme schräg nach vorn zu einem Y ausgestreckt, Daumen zeigen nach oben. Arme und Brust leicht anheben, 2 Sekunden halten, langsam ablegen.',
  tip:'Beine bleiben am Boden, Blick zum Boden. Schulterblätter nach hinten-unten ziehen.',
  A:{t:90,h:0,a1:[93,93],a2:[92,92],l1:[-90,-90,-88],l2:[-90,-90,-88]},
  B:{t:98,h:2,a1:[112,112],a2:[110,110],l1:[-90,-90,-88],l2:[-90,-90,-88]},anchor:{x:'hip',y:'ground'}},
-{id:'hanging_knee',b:3,n:'Knieheben im Hang',type:'r',tgt:8,f:1.6,m:'Bauch · Griff · Hüftbeuger',hang:1,
+{id:'hanging_knee',conc:1,b:3,n:'Knieheben im Hang',type:'r',tgt:8,f:1.6,m:'Bauch · Griff · Hüftbeuger',hang:1,
  d:'An der Stange hängen, Körper ruhig. Knie kontrolliert Richtung Brust ziehen und langsam wieder senken.',
  tip:'Nicht schwingen. Alternative: im Sitzen auf dem Stuhl die Knie anziehen.',
  A:HANG,B:{t:178,h:0,a1:[178,178],a2:[176,176],l1:[95,8,80],l2:[92,6,78]},anchor:'ha1',props:[{type:'bar',at:{j:'ha1'}}]},
@@ -328,7 +328,7 @@ const EX=[
  tip:'Wenn die Form nachlässt, auf die Knie wechseln und weitermachen. Ellenbogen schräg nach hinten.',
  A:{t:111,h:0,a1:[0,0],a2:[-3,-3],l1:[-69,-69,10],l2:[-71,-71,8]},
  B:{t:101,h:4,a1:[-40,60],a2:[-44,56],l1:[-79,-79,6],l2:[-81,-81,4]},anchor:'to1',fix:['ha1','ha2']},
-{id:'dead_bug',b:4,n:'Dead Bug',type:'r',tgt:8,side:1,f:1.1,m:'Tiefe Bauchmuskulatur',mat:1,
+{id:'dead_bug',conc:1,b:4,n:'Dead Bug',type:'r',tgt:8,side:1,f:1.1,m:'Tiefe Bauchmuskulatur',mat:1,
  d:'Rückenlage, Arme zur Decke, Beine im 90°-Winkel angehoben. Einen Arm nach hinten und das gegenüberliegende Bein nach vorn strecken, zurück, Seite wechseln.',
  tip:'Der untere Rücken bleibt am Boden. Beim Strecken langsam ausatmen.',
  A:{t:-90,h:0,a1:[180,180],a2:[178,178],l1:[180,90,180],l2:[178,88,178]},
@@ -342,11 +342,11 @@ const EX=[
  d:'Breiter Stand. Gewicht auf ein Bein verlagern und dieses beugen, das andere Bein bleibt gestreckt. Zurück zur Mitte, dann Seite wechseln.',
  tip:'Fersen bleiben am Boden, Po nach hinten, Brust aufrecht.',
  A:{t:180,a1:[14,-125],l1:[34,34],l2:[34,34]},B:{t:180,a1:[14,-125],l1:[80,-31],l2:[59,59]},anchor:'an1',fix:['an2']},
-{id:'crunch',b:4,n:'Crunch',type:'r',tgt:12,f:0.9,m:'Gerade Bauchmuskeln',mat:1,
+{id:'crunch',conc:1,b:4,n:'Crunch',type:'r',tgt:12,f:0.9,m:'Gerade Bauchmuskeln',mat:1,
  d:'Rückenlage, Füße aufgestellt, Arme vor der Brust gekreuzt. Schultern einrollen und leicht vom Boden lösen, langsam zurück.',
  tip:'Nacken locker, Blick schräg nach oben. Klein und kontrolliert.',
  A:{t:-90,h:0,a1:[110,-75],a2:[106,-72],l1:[125,-20,90],l2:[122,-22,90]},
- B:{t:-125,h:-8,a1:[75,-110],a2:[71,-107],l1:[125,-20,90],l2:[122,-22,90]},anchor:'hip'},
+ B:{t:-96,sp:-36,h:-6,a1:[68,-114],a2:[64,-111],l1:[125,-20,90],l2:[122,-22,90]},anchor:'hip'},
 {id:'shadow_box',b:4,n:'Schattenboxen',type:'t',tgt:30,f:1.1,m:'Ausdauer · Schultern · Rumpf',speed:2,
  d:'Schrittstellung, Fäuste vor dem Kinn. Abwechselnd locker nach vorn schlagen und sofort zurück in die Deckung.',
  tip:'Arme nie ganz durchschlagen, leicht in den Knien federn.',
@@ -359,11 +359,11 @@ const EX=[
  tip:'Ideal nach deinen Klimmzügen: Die langsame Abwärtsphase baut genau die Kraft für die 4. und 5. Wiederholung auf.',
  A:{t:180,h:0,a1:[45,170],l1:[4,2]},B:{t:180,h:0,a1:[170,172],l1:[4,2]},
  anchor:'ha1',props:[{type:'bar',at:{j:'ha1'}}]},
-{id:'calf_raise',b:5,n:'Wadenheben',type:'r',tgt:15,f:0.8,m:'Waden · Sprunggelenke',
+{id:'calf_raise',conc:1,b:5,n:'Wadenheben',type:'r',tgt:15,f:0.8,m:'Waden · Sprunggelenke',
  d:'Aufrecht stehen, eine Hand an der Wand. Fersen langsam so hoch wie möglich heben, kurz halten, wieder absenken.',
  tip:'Schwerer: auf einer Stufe mit den Fersen über der Kante oder einbeinig.',
  A:P({l1:[2,0,90],l2:[-2,-1,90]}),B:P({l1:[2,0,40],l2:[-2,-1,40]}),anchor:'to1'},
-{id:'leg_raise',b:5,n:'Beinheben in Rückenlage',type:'r',tgt:8,f:1.3,m:'Unterer Bauch · Hüftbeuger',mat:1,
+{id:'leg_raise',conc:1,b:5,n:'Beinheben in Rückenlage',type:'r',tgt:8,f:1.3,m:'Unterer Bauch · Hüftbeuger',mat:1,
  d:'Rückenlage, Hände neben dem Po. Gestreckte Beine langsam bis zur Senkrechten heben und kontrolliert wieder absenken, ohne sie abzulegen.',
  tip:'Der untere Rücken bleibt am Boden – sonst die Knie leicht beugen.',
  A:{t:-90,h:0,a1:[90,90],a2:[88,88],l1:[84,84,176],l2:[82,82,174]},B:{t:-90,h:0,a1:[90,90],a2:[88,88],l1:[176,176,262],l2:[174,174,260]},anchor:'hip'},
@@ -371,7 +371,7 @@ const EX=[
  d:'Mit Hilfe eines Stuhls in die obere Klimmzug-Position gehen: Kinn über der Stange, Ellenbogen gebeugt. So lange wie möglich ruhig halten, dann langsam ablassen.',
  tip:'Schultern nach unten ziehen, Brust zur Stange. Baut Kraft für den letzten, schwersten Teil des Klimmzugs auf.',
  A:{t:180,h:0,a1:[45,170],l1:[4,2]},anchor:'ha1',props:[{type:'bar',at:{j:'ha1'}}]},
-{id:'kickback',b:5,n:'Po-Kickback im Vierfüßlerstand',type:'r',tgt:10,side:1,f:1.0,m:'Po · hintere Oberschenkel',mat:1,
+{id:'kickback',conc:1,b:5,n:'Po-Kickback im Vierfüßlerstand',type:'r',tgt:10,side:1,f:1.0,m:'Po · hintere Oberschenkel',mat:1,
  d:'Vierfüßlerstand. Ein Bein mit 90° gebeugtem Knie nach hinten-oben drücken, bis der Oberschenkel waagerecht ist, kurz halten, zurück. Seite wechseln.',
  tip:'Rücken bleibt gerade, kein Hohlkreuz. Fußsohle zeigt zur Decke.',
  A:{t:105,h:0,a1:[0,0],a2:[-2,-2],l1:[0,-90,-90],l2:[-2,-90,-90]},
@@ -379,8 +379,8 @@ const EX=[
 {id:'hollow_hold',b:5,n:'Bananenhalte',type:'t',tgt:15,f:1.5,m:'Ganzer Bauch',mat:1,
  d:'Rückenlage, unteren Rücken in den Boden drücken. Schultern, Arme und gestreckte Beine leicht anheben und halten.',
  tip:'Leichter: Knie anwinkeln oder Arme neben den Körper legen.',
- A:{t:-108,h:6,a1:[-110,-112],a2:[-108,-110],l1:[108,108,198],l2:[106,106,196]},anchor:{x:'hip',y:'ground'}},
-{id:'knee_elbow',b:5,n:'Knie zum Ellenbogen',type:'r',tgt:10,side:1,f:1.0,m:'Bauch · Hüfte · Ausdauer',
+ A:{t:-98,sp:-14,h:4,a1:[-112,-114],a2:[-110,-112],l1:[107,107,197],l2:[105,105,195]},anchor:{x:'hip',y:'ground'}},
+{id:'knee_elbow',conc:1,b:5,n:'Knie zum Ellenbogen',type:'r',tgt:10,side:1,f:1.0,m:'Bauch · Hüfte · Ausdauer',
  d:'Hände an den Hinterkopf. Ein Knie anheben und den Oberkörper leicht eindrehen, sodass Ellenbogen und Knie zueinander kommen. Seite wechseln.',
  tip:'Aufrecht beginnen, der Rücken rundet sich nur leicht.',
  A:{t:180,h:0,a1:[150,-100],a2:[146,-104],l1:[3,0,90],l2:[-3,-1,90]},
@@ -401,26 +401,26 @@ const lerp=(a,b,k)=>a+(b-a)*k;
 const lp=(p,q,k)=>[lerp(p[0],q[0],k),lerp(p[1],q[1],k)];
 const dist=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1]);
 const L={t:50,n:6,hd:10.5,ua:27,fa:25,th:37,sh:35,ft:12};
-const PTS=['hip','sh','sh1','sh2','hp1','hp2','head','el1','ha1','el2','ha2','kn1','an1','to1','kn2','an2','to2'];
-const RADII={side:{head:11,sh:9,hip:10,el1:4.5,el2:4.5,ha1:4,ha2:4,kn1:6,kn2:6,an1:4.5,an2:4.5,to1:3.5,to2:3.5},
+const PTS=['hip','wa','sh','sh1','sh2','hp1','hp2','head','el1','ha1','el2','ha2','kn1','an1','to1','kn2','an2','to2'];
+const RADII={side:{head:11,sh:9,wa:8,hip:10,el1:4.5,el2:4.5,ha1:4,ha2:4,kn1:6,kn2:6,an1:4.5,an2:4.5,to1:3.5,to2:3.5},
              front:{head:11,sh1:6,sh2:6,hp1:6,hp2:6,el1:4.5,el2:4.5,ha1:4,ha2:4,kn1:6,kn2:6,an1:4,an2:4,to1:4,to2:4}};
 
 function norm(p,view){
   const a1=(p.a1||[0,0]).slice(), a2=(p.a2||a1).slice(), l1=(p.l1||[0,0]).slice(), l2=(p.l2||l1).slice();
   const fixA=a=>[a[0],a[1],a[2]??1];
   const fixL=l=>[l[0],l[1],l[2]??(view==='front'?null:l[1]+90),l[3]??1];
-  return {t:p.t??180,h:p.h??0,a1:fixA(a1),a2:fixA(a2),l1:fixL(l1),l2:fixL(l2)};
+  return {t:p.t??180,h:p.h??0,sp:p.sp??0,a1:fixA(a1),a2:fixA(a2),l1:fixL(l1),l2:fixL(l2)};
 }
 function lerpPose(A,B,k){
   const la=(x,y)=>x.map((v,i)=>v===null||y[i]===null?(v??y[i]):lerp(v,y[i],k));
-  return {t:lerp(A.t,B.t,k),h:lerp(A.h,B.h,k),a1:la(A.a1,B.a1),a2:la(A.a2,B.a2),l1:la(A.l1,B.l1),l2:la(A.l2,B.l2)};
+  return {t:lerp(A.t,B.t,k),h:lerp(A.h,B.h,k),sp:lerp(A.sp,B.sp,k),a1:la(A.a1,B.a1),a2:la(A.a2,B.a2),l1:la(A.l1,B.l1),l2:la(A.l2,B.l2)};
 }
 function skel(p,view){
   const J={hip:[0,0]};const t=p.t,h=p.h,a1=p.a1,a2=p.a2,l1=p.l1,l2=p.l2;
   J.len={ua1:L.ua*a1[2],fa1:L.fa*a1[2],ua2:L.ua*a2[2],fa2:L.fa*a2[2],th1:L.th*l1[3],sh1:L.sh*l1[3],th2:L.th*l2[3],sh2:L.sh*l2[3]};
   if(view==='front'){
     const u=dir(t),pr=[-u[1],u[0]],rel=t-180,sw=15,hw=9.5;
-    const top=mv(J.hip,t,L.t);J.sh=top;J.u=u;J.pr=pr;
+    const top=mv(J.hip,t,L.t);J.sh=top;J.u=u;J.pr=pr;J.wa=mv(J.hip,t,21);J.t=t;J.t2=t;J.h=h;
     J.sh1=[top[0]+pr[0]*sw,top[1]+pr[1]*sw];J.sh2=[top[0]-pr[0]*sw,top[1]-pr[1]*sw];
     J.hp1=[pr[0]*hw,pr[1]*hw];J.hp2=[-pr[0]*hw,-pr[1]*hw];
     J.head=mv(top,t+h,L.n+L.hd);J.headRot=180-(t+h);
@@ -432,8 +432,8 @@ function skel(p,view){
     J.fa2=l2[2]!==null&&l2[2]!==undefined?-l2[2]+rel:-l2[1]+rel-28;
     J.to1=mv(J.an1,J.fa1,6);J.to2=mv(J.an2,J.fa2,6);
   }else{
-    J.sh=J.sh1=J.sh2=mv(J.hip,t,L.t);J.hp1=J.hp2=J.hip;J.u=dir(t);
-    J.head=mv(J.sh,t+h,L.n+L.hd);J.headRot=180-(t+h);J.t=t;
+    const t2=t+(p.sp||0);J.wa=mv(J.hip,t,21);J.sh=J.sh1=J.sh2=mv(J.wa,t2,29);J.hp1=J.hp2=J.hip;J.u=dir(t);
+    J.head=mv(J.sh,t2+h,L.n+L.hd);J.headRot=180-(t2+h);J.t=t;J.t2=t2;J.h=h;
     J.el1=mv(J.sh,a1[0],J.len.ua1);J.ha1=mv(J.el1,a1[1],J.len.fa1);
     J.el2=mv(J.sh,a2[0],J.len.ua2);J.ha2=mv(J.el2,a2[1],J.len.fa2);
     J.kn1=mv(J.hip,l1[0],J.len.th1);J.an1=mv(J.kn1,l1[1],J.len.sh1);
@@ -505,77 +505,125 @@ function propBounds(ex,pr){
   return null;
 }
 
-/* ---- Zeichnen ---- */
+/* ---- Zeichnen (anatomische Figuren) ---- */
 const r1=n=>Math.round(n*10)/10;
+const pt=p=>`${r1(p[0])},${r1(p[1])}`;
 const ln=(a,b,w,c,op)=>`<line x1="${r1(a[0])}" y1="${r1(a[1])}" x2="${r1(b[0])}" y2="${r1(b[1])}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"${op?` opacity="${op}"`:''}/>`;
-const ci=(p,r,c)=>`<circle cx="${r1(p[0])}" cy="${r1(p[1])}" r="${r}" fill="${c}"/>`;
+const ci=(p,r,c,op)=>`<circle cx="${r1(p[0])}" cy="${r1(p[1])}" r="${r1(r)}" fill="${c}"${op?` opacity="${op}"`:''}/>`;
 function shade(hex,f){const n=parseInt(hex.slice(1),16);const c=[n>>16&255,n>>8&255,n&255].map(v=>Math.max(0,Math.min(255,Math.round(v*f))));return '#'+c.map(v=>v.toString(16).padStart(2,'0')).join('');}
-const HS={
- side:{
-  cap:'M9.6,-4.6C8.8,-10.6 2.6,-13.4 -3.2,-12.4C-9.2,-11.2 -12.6,-5.2 -11.6,1.2C-11,5.2 -9.2,8.4 -7.2,9.6C-6.4,5.6 -5.4,2.2 -3,0C0.2,-3 4.6,-4.4 9.6,-4.6Z',
-  pony:'M-8,-7C-17,-7 -20.5,4 -17.5,15C-16.5,18 -13,18 -13.2,13.5C-14,6.5 -12,0.5 -6.5,-2.5Z',
-  long:'M-4,-11C-13,-9.5 -15.2,4 -13.6,22C-10,24 -5.4,24 -2.6,22C-4.2,12 -4,4 -1,-2Z',
-  bob:'M-4,-11C-13,-9.5 -14.6,2 -12.2,10.6C-9,12.6 -5,12.2 -2.6,10.6C-4,6 -3.6,2 -1,-2Z',
-  beard:'M10.3,1.6C10.2,7.4 6.4,10.8 1.2,10.6C-2.2,10.4 -4,8 -4.4,5C-2.2,6.2 0.4,6.8 3,6.2C6,5.6 8.6,4 10.3,1.6Z',
-  curls:[[-8.5,-8.5,5.8],[-2.5,-12,5.6],[3.8,-11.4,5],[-12,-1.5,5.4],[-10.5,5,4.8],[8,-8.5,4]]
- },
- front:{
-  cap:'M-10.8,1C-11.6,-8.8 -5.6,-12.8 0,-12.8C5.6,-12.8 11.6,-8.8 10.8,1C9.6,-4.2 6.2,-6.8 0,-6.6C-6.2,-6.8 -9.6,-4.2 -10.8,1Z',
-  long:'M-11.6,-6C-14.4,4 -14.4,16 -12.8,24L12.8,24C14.4,16 14.4,4 11.6,-6Z',
-  bob:'M-11.8,-5C-13.6,2 -13.2,8 -11.6,11.6L11.6,11.6C13.2,8 13.6,2 11.8,-5Z',
-  pony:'M6.5,-8C14.5,-6 15.5,6 12.8,15C11,10.5 10,4.5 7.8,0Z',
-  beard:'M-9.8,1.5C-9.5,9.5 -4.5,12.4 0,12.4C4.5,12.4 9.5,9.5 9.8,1.5C7.5,6.5 4,7.4 0,7.4C-4,7.4 -7.5,6.5 -9.8,1.5Z',
-  curls:[[-9.5,-6,5.4],[-6,-11,5.6],[0,-13,5.8],[6,-11,5.6],[9.5,-6,5.4],[-11.5,0,4.4],[11.5,0,4.4]]
- }};
-function headBack(tr,J,view){
-  const H=HS[view];let s='';
-  if(tr.hs==='long')s+=`<path d="${H.long}" fill="${tr.hair}"/>`;
-  if(tr.hs==='bob')s+=`<path d="${H.bob}" fill="${tr.hair}"/>`;
-  if(tr.hs==='pony')s+=`<path d="${H.pony}" fill="${tr.hair}"/>`;
-  if(!s)return '';
-  return `<g transform="translate(${r1(J.head[0])},${r1(J.head[1])}) rotate(${r1(J.headRot)})">${s}</g>`;
+const nrm=(a,b)=>{const dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy)||1;return [-dy/l,dx/l];};
+const off=(p,n,s)=>[p[0]+n[0]*s,p[1]+n[1]*s];
+const add2=(p,u,a,v,b)=>[p[0]+u[0]*a+v[0]*b,p[1]+u[1]*a+v[1]*b];
+/* Glatte geschlossene Kontur (Catmull-Rom) */
+function smooth(P){const n=P.length;let d=`M${pt(P[0])}`;for(let i=0;i<n;i++){const p0=P[(i-1+n)%n],p1=P[i],p2=P[(i+1)%n],p3=P[(i+2)%n];
+  const c1=[p1[0]+(p2[0]-p0[0])/6,p1[1]+(p2[1]-p0[1])/6],c2=[p2[0]-(p3[0]-p1[0])/6,p2[1]-(p3[1]-p1[1])/6];d+=`C${pt(c1)} ${pt(c2)} ${pt(p2)}`;}return d+'Z';}
+/* Gliedmaße mit Muskelbauch: ra/rb = halbe Breite an den Enden, mp/mn = Bauch auf +n/−n-Seite (bei 0.42 der Länge) */
+function limb(a,b,ra,mp,mn,rb,col){
+  const n=nrm(a,b),m=lp(a,b,.42),q=(ra+rb)/2;
+  const c1=off(m,n,2*mp-q),c2=off(m,n,-(2*mn-q));
+  return `<path d="M${pt(off(a,n,ra))}Q${pt(c1)} ${pt(off(b,n,rb))}L${pt(off(b,n,-rb))}Q${pt(c2)} ${pt(off(a,n,-ra))}Z" fill="${col}"/>`+ci(a,ra,col)+ci(b,rb,col);
 }
-function headFront(tr,J,view){
-  const H=HS[view],sk=tr.skin,dk=shade(sk,.86);let s='';
+/* Hand (seitlich: Faust/Handfläche) */
+function hand(E,H,col,dk){const u=nrm(E,H),d=[u[1],-u[0]];const c=add2(H,d,3.2,u,0);
+  return `<ellipse cx="${r1(c[0])}" cy="${r1(c[1])}" rx="5" ry="3.6" transform="rotate(${r1(Math.atan2(d[1],d[0])/RAD)} ${r1(c[0])} ${r1(c[1])})" fill="${col}"/>`+ci(add2(H,d,1.6,u,-2.6),1.7,dk);}
+/* Schuh seitlich: Ursprung Knöchel, x Richtung Zehen, +n = Sohle */
+function shoeSide(A,T,col,sole){
+  const x=[(T[0]-A[0]),(T[1]-A[1])],l=Math.hypot(x[0],x[1])||1,ux=[x[0]/l,x[1]/l],n=[-ux[1],ux[0]],s=l/12;
+  const P=(a,b)=>pt(add2(A,ux,a*s,n,b*s));
+  return `<path d="M${P(-4.6,-3.4)}C${P(-6,-1)} ${P(-6,3)} ${P(-4.8,4.6)}L${P(12.6,5)}C${P(15.2,5)} ${P(15.6,2.4)} ${P(13.8,1)}C${P(10.5,-0.6)} ${P(7,-2.6)} ${P(3.2,-4.6)}C${P(0.8,-5.6)} ${P(-2.6,-5.2)} ${P(-4.6,-3.4)}Z" fill="${col}"/>`+
+         `<path d="M${P(-5.2,3.4)}L${P(13.8,3.7)}" stroke="${sole}" stroke-width="${r1(1.8*s)}" stroke-linecap="round"/>`;
+}
+/* Köpfe */
+const HEAD={
+ side:{face:'M-9.8,-1C-10.2,-9.5 -4,-12.6 1.5,-12.3C7.5,-12 10.6,-7.5 10.4,-2.5L11.7,1.7L10.3,2.6L10.4,4.6C10.3,7.8 8.7,10.2 5.4,11.1C3.2,11.7 0.8,11.5 -1.6,10.5C-3.6,9.5 -5.2,8.3 -6.2,7C-8.8,5.6 -9.9,3 -9.8,-1Z',
+  cap:'M10.2,-4.8C9.6,-10.6 4.2,-13.8 -1.5,-13.4C-7.6,-13 -11.3,-8.2 -10.7,-2.2C-10.5,0.6 -9.9,2.8 -8.7,4.4C-8.1,1.6 -7,-0.8 -5,-2.4C-2.4,-4.6 2.5,-5.4 6.5,-4.8C8,-4.6 9.2,-4.7 10.2,-4.8Z',
+  quiff:'M10.4,-4.6C11.4,-9.4 8.2,-15.2 1.4,-15.4C-6,-15.4 -11.4,-10 -10.8,-2.6C-10.6,0.4 -9.9,2.8 -8.7,4.4C-8.1,1.6 -7,-0.8 -5,-2.4C-2.2,-4.8 3,-5.6 7,-5C8.3,-4.8 9.4,-4.7 10.4,-4.6Z',
+  beard:'M10.4,3C10.3,7.8 8.7,10.2 5.4,11.1C3.2,11.7 0.8,11.5 -1.6,10.5C-3.6,9.5 -5.2,8.3 -6.2,7L-5.4,3.2C-3.4,5.4 0.2,6.2 3.4,6C6,5.8 8.4,4.8 10.4,3Z',
+  curls:[[-8,-8.8,5.4],[-2.4,-12.4,5.4],[3.8,-12,4.8],[-11.2,-2.4,5],[-10.2,3.6,4.2],[8.2,-8.6,3.8]]},
+ front:{face:'M-9.6,-2C-10,-10.6 -5,-13 0,-13C5,-13 10,-10.6 9.6,-2L9.2,4C8.8,8.6 5,12.2 0,12.6C-5,12.2 -8.8,8.6 -9.2,4Z',
+  cap:'M-9.9,1C-10.8,-9.6 -5.2,-14 0,-14C5.2,-14 10.8,-9.6 9.9,1C9.4,-3 8,-6 5.5,-7.2C2,-8.4 -2,-8.4 -5.5,-7.2C-8,-6 -9.4,-3 -9.9,1Z',
+  quiff:'M-9.9,1C-10.8,-10 -5.6,-15.6 0.6,-15.8C6.4,-15.6 10.9,-10.4 9.9,1C9.4,-3 8,-6.4 5.5,-7.6C2,-8.8 -2,-8.6 -5.5,-7.2C-8,-6 -9.4,-3 -9.9,1Z',
+  beard:'M-9.2,2C-9,8.6 -5,12.8 0,13C5,12.8 9,8.6 9.2,2C8,6 5,7.8 2.4,7.1C1,6.7 -1,6.7 -2.4,7.1C-5,7.8 -8,6 -9.2,2Z',
+  curls:[[-8.6,-7,5],[-5,-11.6,5.4],[0.4,-13.2,5.6],[5.6,-11.6,5.4],[9,-7,5],[-10.6,-1,4],[10.6,-1,4]]}};
+function head(tr,J,view){
+  const H=HEAD[view],sk=tr.skin,dk=shade(sk,.82),hr=tr.hair;let s='';
+  const capPath=tr.hs==='quiff'?H.quiff:H.cap,capOp=tr.hs==='buzz'?' opacity=".78"':'';
+  const beard=tr.beard===1?`<path d="${H.beard}" fill="${hr}"/>`:tr.beard==='s'?`<path d="${H.beard}" fill="${hr}" opacity=".35"/>`:'';
   if(view==='front'){
-    s+=`<circle cx="-10.4" cy="1.4" r="2.4" fill="${dk}"/><circle cx="10.4" cy="1.4" r="2.4" fill="${dk}"/>`;
-    if(tr.hs==='bun')s+=`<circle cx="0" cy="-13.4" r="5.2" fill="${tr.hair}"/>`;
-    s+=`<circle r="10.5" fill="${sk}"/>`;
-    if(tr.hs==='curly')H.curls.forEach(c=>s+=`<circle cx="${c[0]}" cy="${c[1]}" r="${c[2]}" fill="${tr.hair}"/>`);
-    s+=`<path d="${H.cap}" fill="${tr.hair}"${tr.hs==='buzz'?' opacity=".8"':''}/>`;
-    if(tr.beard)s+=`<path d="${H.beard}" fill="${tr.hair}"/>`;
-    s+=`<circle cx="-3.7" cy="0.6" r="1.25" fill="#1b1b1b"/><circle cx="3.7" cy="0.6" r="1.25" fill="#1b1b1b"/>`;
-    s+=`<path d="M-5.4,-2.6L-2.2,-2.9M2.2,-2.9L5.4,-2.6" stroke="${tr.hair}" stroke-width="1.2" stroke-linecap="round"/>`;
-    s+=`<path d="M-2.6,5.4Q0,7.2 2.6,5.4" stroke="#7a3f36" stroke-width="1.1" fill="none" stroke-linecap="round"/>`;
+    s+=`<ellipse cx="-9.8" cy="1.6" rx="2.2" ry="3.2" fill="${dk}"/><ellipse cx="9.8" cy="1.6" rx="2.2" ry="3.2" fill="${dk}"/>`;
+    s+=`<path d="${H.face}" fill="${sk}"/>`;
+    if(tr.hs==='curly')H.curls.forEach(c=>s+=`<circle cx="${c[0]}" cy="${c[1]}" r="${c[2]}" fill="${hr}"/>`);
+    s+=`<path d="${capPath}" fill="${hr}"${capOp}/>`+beard;
+    s+=`<path d="M-6,-3.2L-1.8,-3.6M1.8,-3.6L6,-3.2" stroke="${hr}" stroke-width="1.5" stroke-linecap="round"/>`;
+    s+=`<ellipse cx="-3.8" cy="0.4" rx="1.4" ry="1.05" fill="#1b1b1b"/><ellipse cx="3.8" cy="0.4" rx="1.4" ry="1.05" fill="#1b1b1b"/>`;
+    s+=`<path d="M0,1.2L-1.1,4.9L1,5.2" stroke="${dk}" stroke-width=".9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+    s+=`<path d="M-2.8,8Q0,8.9 2.8,8" stroke="#6e3a31" stroke-width="1.1" fill="none" stroke-linecap="round"/>`;
   }else{
-    if(tr.hs==='bun')s+=`<circle cx="-8.6" cy="-9.6" r="5.2" fill="${tr.hair}"/>`;
-    s+=`<circle r="10.5" fill="${sk}"/>`;
-    s+=`<path d="M10.2,-1.4Q12.8,1.6 10.4,2.9" fill="${sk}" stroke="${dk}" stroke-width=".8"/>`;
-    if(tr.hs==='curly')H.curls.forEach(c=>s+=`<circle cx="${c[0]}" cy="${c[1]}" r="${c[2]}" fill="${tr.hair}"/>`);
-    s+=`<path d="${H.cap}" fill="${tr.hair}"${tr.hs==='buzz'?' opacity=".8"':''}/>`;
-    if(tr.hs==='pony')s+=`<circle cx="-9.6" cy="-4.4" r="1.8" fill="${shade(tr.top,1)}"/>`;
-    s+=`<ellipse cx="-1.6" cy="0.9" rx="2.1" ry="2.8" fill="${dk}"/>`;
-    if(tr.beard)s+=`<path d="${H.beard}" fill="${tr.hair}"/>`;
-    s+=`<circle cx="5.7" cy="-1.4" r="1.25" fill="#1b1b1b"/>`;
-    s+=`<path d="M3.6,-4.6L7.8,-4.3" stroke="${tr.hair}" stroke-width="1.2" stroke-linecap="round"/>`;
-    s+=`<path d="M7.1,5.7Q8.3,6.5 9.5,5.6" stroke="#7a3f36" stroke-width="1" fill="none" stroke-linecap="round"/>`;
+    s+=`<path d="${H.face}" fill="${sk}"/>`;
+    if(tr.hs==='curly')H.curls.forEach(c=>s+=`<circle cx="${c[0]}" cy="${c[1]}" r="${c[2]}" fill="${hr}"/>`);
+    s+=`<path d="${capPath}" fill="${hr}"${capOp}/>`;
+    s+=`<ellipse cx="-2.2" cy="1.2" rx="2.1" ry="3" fill="${dk}"/>`+beard;
+    s+=`<path d="M3.8,-4.6L8.4,-4.1" stroke="${hr}" stroke-width="1.6" stroke-linecap="round"/>`;
+    s+=`<ellipse cx="6.2" cy="-1.3" rx="1.25" ry="1" fill="#1b1b1b"/>`;
+    s+=`<path d="M8,6.6Q9.1,7.1 9.9,6.4" stroke="#6e3a31" stroke-width="1" fill="none" stroke-linecap="round"/>`;
   }
   return `<g transform="translate(${r1(J.head[0])},${r1(J.head[1])}) rotate(${r1(J.headRot)})">${s}</g>`;
 }
-function W(tr){return tr.f?{ua:8,fa:7,th:12.5,sh:10,t:19,sw:13.5,ww:9.5}:{ua:9.5,fa:8,th:13.5,sh:10.5,t:22,sw:15.5,ww:11.5};}
-function arm(J,i,tr,far){
-  const w=W(tr),k=far?.74:1,sk=shade(tr.skin,k),top=shade(tr.top,k);
-  const S=J['sh'+i],E=J['el'+i],H=J['ha'+i];let s=ln(S,E,w.ua,sk);
-  if(tr.sl==='tee')s+=ln(S,lp(S,E,.5),w.ua+1.6,top);
-  s+=ln(E,H,w.fa,sk)+ci(H,w.fa*.58,sk);return s;
+/* Arm & Bein (Seitenansicht und Front) */
+function arm(J,i,tr,far,view){
+  const k=far?.72:1,sk=shade(tr.skin,k),top=shade(tr.top,k),dk=shade(tr.skin,k*.8);
+  const S=J['sh'+i],E=J['el'+i],H=J['ha'+i];let s='';
+  s+=limb(S,E,5.6,5.2,5.4,3.9,sk);                       // Oberarm (Trizeps/Bizeps)
+  s+=limb(E,H,3.9,4.3,3.9,2.7,sk);                       // Unterarm
+  s+=hand(E,H,sk,dk);
+  const delt=tr.sl==='tee'?top:sk;
+  if(tr.sl==='tee'){const m=lp(S,E,.5);s+=limb(S,m,6.6,6.4,6.4,6,top);}
+  s+=ci(S,6.4,delt);                                     // Schulter (Deltamuskel)
+  return s;
 }
-function leg(J,i,tr,far){
-  const w=W(tr),k=far?.74:1,sk=shade(tr.skin,k),bot=shade(tr.bot,k),shoe=shade(tr.shoe,far?.8:1);
+function leg(J,i,tr,far,view){
+  const k=far?.72:1,sk=shade(tr.skin,k),bot=shade(tr.bot,k),shoe=shade(tr.shoe,far?.8:1),sole=shade(tr.shoe,far?.55:.7);
   const Hp=J['hp'+i],K=J['kn'+i],A=J['an'+i],T=J['to'+i];let s='';
-  if(tr.bs==='shorts'){s+=ln(Hp,K,w.th,sk)+ln(K,A,w.sh,sk)+ln(Hp,lp(Hp,K,.58),w.th+1.4,bot);}
-  else{s+=ln(Hp,K,w.th,bot)+ln(K,A,w.sh,bot);}
-  s+=ln(A,T,7,shoe)+ci(A,3.8,shoe);return s;
+  const thighCol=bot,shinCol=tr.bs==='shorts'?sk:bot;
+  if(tr.bs==='shorts'){s+=limb(Hp,K,8.2,8.4,7.6,5.9,sk);const m=lp(Hp,K,.6);s+=limb(Hp,m,8.9,9,8.4,7.9,bot);}
+  else s+=limb(Hp,K,8.2,8.4,7.6,6,thighCol);
+  s+=limb(K,A,5.7,view==='front'?5.8:6.6,view==='front'?5.8:4.8,3.4,shinCol);   // Wade hinten
+  if(view==='front'){const d=[T[0]-A[0],T[1]-A[1]],a=Math.atan2(d[1],d[0])/RAD,c=lp(A,T,.7);
+    s+=`<ellipse cx="${r1(c[0])}" cy="${r1(c[1])}" rx="6.2" ry="4.2" transform="rotate(${r1(a)} ${r1(c[0])} ${r1(c[1])})" fill="${shoe}"/>`;}
+  else s+=shoeSide(A,T,shoe,sole);
+  return s;
 }
+/* Rumpf seitlich mit zweigliedriger Wirbelsäule */
+function torsoSide(J,tr){
+  const H=J.hip,W=J.wa,S=J.sh,u1=dir(J.t),u2=dir(J.t2),f1=dir(J.t-90),f2=dir(J.t2-90);
+  const C=mv(W,J.t2,15);
+  const body=[add2(H,u1,-4,f1,-9.4),add2(W,u1,0,f1,-6.6),add2(C,u2,0,f2,-8.6),add2(S,u2,1,f2,-7.2),add2(S,u2,5.5,f2,-3),
+              add2(S,u2,5,f2,3.6),add2(S,u2,0,f2,8.2),add2(C,u2,1.5,f2,11),add2(C,u2,-5,f2,9.2),add2(W,u1,0,f1,7.6),add2(H,u1,0,f1,8),add2(H,u1,-6,f1,3)];
+  let s=`<path d="${smooth(body)}" fill="${tr.top}"/>`;
+  s+=`<path d="M${pt(add2(C,u2,-5.5,f2,8.6))}Q${pt(add2(C,u2,-2.4,f2,4))} ${pt(add2(C,u2,1,f2,1.5))}" stroke="${shade(tr.top,.82)}" stroke-width="1.1" fill="none"/>`;
+  const shorts=[add2(H,u1,-6.4,f1,-9.8),add2(H,u1,5.6,f1,-7.4),add2(H,u1,6,f1,8.2),add2(H,u1,-3,f1,8),add2(H,u1,-7,f1,1)];
+  s+=`<path d="${smooth(shorts)}" fill="${tr.bot}"/>`+ln(add2(H,u1,5.4,f1,-7.4),add2(H,u1,5.8,f1,8),1.6,shade(tr.bot,1.35));
+  return s;
+}
+function neckSide(J,tr){const d=dir(J.t2+J.h*.5);return limb(J.sh,mv(J.sh,J.t2+J.h*.5,11),4.6,4.4,4.4,4.2,shade(tr.skin,.94));}
+/* Rumpf frontal (V-Form) */
+function torsoFront(J,tr){
+  const S=J.sh,H=J.hip,u=J.u,p=J.pr,P=(c,a,b)=>add2(c,u,a,p,b);
+  const R=[P(S,3,6),P(S,1.2,12.5),P(S,-1.5,17.2),P(S,-10,15.4),P(S,-17,13.8),P(H,18,11.2),P(H,8,11.8),P(H,8,-11.8),P(H,18,-11.2),P(S,-17,-13.8),P(S,-10,-15.4),P(S,-1.5,-17.2),P(S,1.2,-12.5),P(S,3,-6)];
+  let s=`<path d="${smooth(R)}" fill="${tr.top}"/>`;
+  const dk=shade(tr.top,.8);
+  s+=`<path d="M${pt(P(S,-14,-11))}Q${pt(P(S,-17,-4))} ${pt(P(S,-15,0))}Q${pt(P(S,-17,4))} ${pt(P(S,-14,11))}" stroke="${dk}" stroke-width="1.1" fill="none"/>`;
+  if(tr.sl==='tank')s+=`<path d="M${pt(P(S,2.6,-6.5))}Q${pt(P(S,-6.5,0))} ${pt(P(S,2.6,6.5))}" fill="${shade(tr.skin,1)}"/>`;
+  else s+=`<path d="M${pt(P(S,3,-5.6))}Q${pt(P(S,-2.5,0))} ${pt(P(S,3,5.6))}" fill="${shade(tr.skin,.96)}"/>`;
+  const SH=[P(H,9.6,-11.8),P(H,9.6,11.8),P(H,-1,12.6),P(H,-8,3),P(H,-6,0),P(H,-8,-3),P(H,-1,-12.6)];
+  s+=`<path d="${smooth(SH)}" fill="${tr.bot}"/>`+ln(P(H,9.2,-11.4),P(H,9.2,11.4),1.6,shade(tr.bot,1.35));
+  return s;
+}
+function shadowFor(ex,J){
+  if(ex.hang)return '';const xs=[];PTS.forEach(k=>{if(J[k]&&J[k][1]>-14)xs.push(J[k][0]);});if(!xs.length)return '';
+  const a=Math.min(...xs),b=Math.max(...xs);return `<ellipse cx="${r1((a+b)/2)}" cy="1.5" rx="${r1((b-a)/2+12)}" ry="3.4" fill="#000" opacity=".35"/>`;
+}
+function W(tr){return {};}
 function drawProp(ex,pr,J){
   const A=ex._A;
   if(pr.type==='chair'){
@@ -603,37 +651,25 @@ function drawProp(ex,pr,J){
 function trainerFor(i){return TRAINERS[i%TRAINERS.length];}
 function drawScene(ex,tr,k){
   prep(ex);const J=frame(ex,k),view=ex.view,vb=ex._vb;let s='';
-  // Boden
   const bands=(ex.props||[]).filter(p=>p.type==='band'),back=(ex.props||[]).filter(p=>p.type!=='band');
   back.filter(p=>p.type==='wall'||p.type==='door').forEach(p=>s+=drawProp(ex,p,J));
   if(!ex.hang){s+=`<rect x="${r1(vb[0])}" y="0" width="${r1(vb[2])}" height="${r1(vb[1]+vb[3])}" fill="url(#gfl)"/>`+ln([vb[0],0],[vb[0]+vb[2],0],1.2,'#34433a');}
   if(ex.mat){const b=ex._fb;s+=`<rect x="${r1(b[0]-4)}" y="-3" width="${r1(b[2]-b[0]+8)}" height="4" rx="2" fill="#2f5a34"/>`;}
+  s+=shadowFor(ex,J);
   back.filter(p=>p.type!=='wall'&&p.type!=='door').forEach(p=>s+=drawProp(ex,p,J));
-  const w=W(tr);
   if(view==='front'){
-    s+=headBack(tr,J,view);
-    s+=leg(J,2,tr,0)+leg(J,1,tr,0);
-    // Hose/Becken
-    const u=J.u,pr=J.pr,hw=9.5;const P2=(c,a,b)=>[c[0]+u[0]*a+pr[0]*b,c[1]+u[1]*a+pr[1]*b];
-    s+=`<path d="M${P2(J.hip,10,-(hw+2.5)).map(r1)}L${P2(J.hip,10,hw+2.5).map(r1)}L${P2(J.hip,-2,hw+3).map(r1)}L${P2(J.hip,-5,0).map(r1)}L${P2(J.hip,-2,-(hw+3)).map(r1)}Z" fill="${tr.bot}" stroke="${tr.bot}" stroke-width="6" stroke-linejoin="round"/>`;
-    s+=ln(J.sh,mv(J.sh,J.headRot===undefined?180:180-J.headRot,12),8,tr.skin);
-    const sw=w.sw,ww=w.ww,top=J.sh;
-    const pts=[P2(top,0,-sw),P2(top,0,sw),P2(J.hip,22,ww+1),P2(J.hip,9,hw+2.5),P2(J.hip,9,-(hw+2.5)),P2(J.hip,22,-(ww+1))];
-    s+=`<path d="M${pts.map(p=>p.map(r1).join(',')).join('L')}Z" fill="${tr.top}" stroke="${tr.top}" stroke-width="7" stroke-linejoin="round"/>`;
-    if(tr.sl==='tank')s+=`<path d="M${P2(top,1,-5).map(r1)}Q${P2(top,-6,0).map(r1)} ${P2(top,1,5).map(r1)}" stroke="${shade(tr.top,.8)}" stroke-width="1.6" fill="none"/>`;
-    s+=arm(J,2,tr,0)+arm(J,1,tr,0);
-    s+=headFront(tr,J,view);
+    s+=leg(J,2,tr,0,'front')+leg(J,1,tr,0,'front');
+    s+=limb(J.sh,mv(J.sh,180-J.headRot,12),5.2,5,5,4.8,shade(tr.skin,.94));
+    s+=torsoFront(J,tr);
+    s+=arm(J,2,tr,0,'front')+arm(J,1,tr,0,'front');
+    s+=head(tr,J,'front');
   }else{
     bands.filter(p=>p.far).forEach(p=>s+=drawProp(ex,p,J));
-    s+=leg(J,2,tr,1)+arm(J,2,tr,1);
-    s+=headBack(tr,J,view);
-    s+=ln(J.sh,mv(J.sh,J.t+0,9),7.5,tr.skin);
-    s+=ln(J.hip,J.sh,w.t,tr.top);
-    if(tr.f){const fr=dir(J.t-90),c=lp(J.hip,J.sh,.72);s+=ci([c[0]+fr[0]*w.t*.3,c[1]+fr[1]*w.t*.3],w.t*.36,tr.top);}
-    s+=ln(J.hip,lp(J.hip,J.sh,.2),w.t+.6,tr.bot)+ci(J.hip,w.t*.56,tr.bot);
-    s+=leg(J,1,tr,0);
-    s+=headFront(tr,J,view);
-    s+=arm(J,1,tr,0);
+    s+=leg(J,2,tr,1,'side')+arm(J,2,tr,1,'side');
+    s+=neckSide(J,tr)+torsoSide(J,tr);
+    s+=leg(J,1,tr,0,'side');
+    s+=head(tr,J,'side');
+    s+=arm(J,1,tr,0,'side');
   }
   bands.filter(p=>!(p.far&&view!=='front')).forEach(p=>s+=drawProp(ex,p,J));
   return s;
@@ -642,7 +678,7 @@ function svgOpen(ex){prep(ex);const v=ex._vb;return `<svg viewBox="${v.map(r1).j
 function svgStatic(i,k){const ex=EX[i];return svgOpen(ex)+drawScene(ex,trainerFor(i),k||0)+'</g></svg>';}
 const ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
 function phaseK(ms,ex){
-  const sp=ex.speed||1,T=(ex.T||[450,1000,450,1000]).map(x=>x/sp),tot=T[0]+T[1]+T[2]+T[3];let t=ms%tot;
+  const sp=ex.speed||1,T=(ex.T||(sp>=2?[150,800,150,800]:ex.conc?[450,950,650,1350]:[450,1400,250,950])).map(x=>x/sp),tot=T[0]+T[1]+T[2]+T[3];let t=ms%tot;
   if(t<T[0])return 0;t-=T[0];if(t<T[1])return ease(t/T[1]);t-=T[1];if(t<T[2])return 1;t-=T[2];return 1-ease(t/T[3]);
 }
 /* Animationssteuerung: genau eine aktive Bühne */
@@ -786,7 +822,7 @@ function renderHome(){
    <button class="btn ghost" data-a="score">So zählen die Punkte</button>
    <button class="btn ghost" data-a="settings">Einstellungen &amp; Profil</button>
   </div>
-  <p class="muted small" style="text-align:center;margin-top:22px">Alle Daten bleiben nur auf diesem Gerät gespeichert. · Version 1.4</p>
+  <p class="muted small" style="text-align:center;margin-top:22px">Alle Daten bleiben nur auf diesem Gerät gespeichert. · Version 1.5</p>
   </div>`;
 }
 
